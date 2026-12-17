@@ -1,0 +1,26 @@
+name: Journal AED
+on:
+  push:
+    branches: [main]
+    paths: ['notes.json', 'build.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: aed-journal
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 build.py
+      - name: Actualiser le journal
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualiser le journal AED"
+            git push origin HEAD:main
+          fi
