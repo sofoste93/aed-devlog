@@ -8,5 +8,10 @@
     "fr": "Premiers tests locaux réussis pour la connexion, les droits du secrétariat et les inscriptions provisoires. Les doublons sont refusés.",
     "date": "2026-12-17",
     "en": "First local tests passed for sign-in, secretary permissions and draft registrations. Duplicate registrations are rejected."
+  },
+  {
+    "fr": "Le prototype permet de vérifier un fichier CSV avant import, de gérer les inscriptions et de choisir les parts par cahier. Les tests couvrent aussi le retrait des droits du secrétariat.",
+    "date": "2026-12-18",
+    "en": "The prototype supports CSV previews, registration management and share selection for each savings circle. Tests also cover revoking secretary permissions."
   }
 ]
